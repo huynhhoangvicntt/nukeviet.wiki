@@ -1,7 +1,7 @@
 ### 12/11/2024 Nâng cấp tính năng lưu trữ và hiển thị dữ liệu thống kê truy cập
 Sửa cấu trúc bảng counter để lưu thêm thông tin ngày
 ```
-ALTER TABLE `nv4_counter` ADD `stat_date` INT(11) NOT NULL DEFAULT '0' AFTER `last_update`;
+ALTER TABLE `nv4_counter` ADD `stat_date` INT(11) NOT NULL DEFAULT '0';
 ```
 ```
 ALTER TABLE `nv4_counter` ADD INDEX `stat_date` (`stat_date`);
